@@ -1,0 +1,12 @@
+{
+  "api": {
+    "provider": "openweathermap",
+    "apiKey": "9c5b80ff685def9c12c0c22658f8aa20"
+  },
+  "city": {
+    "name": "Niort",
+    "lat": 46.323716,
+    "lon": -0.464777
+  },
+  "updateIntervalMs": 3600000
+}

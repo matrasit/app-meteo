@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <title>Weather</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1 id="ville">Chargement...</h1>
+                <div id="updated-at">—</div>
+            </header>
+
+            <section >
+                <div id="temp" class="t-size">--°</div>
+                <div id="condition">
+                    <img id="icon" alt="icon météo">
+                    <div id="desc">—</div>
+                </div>
+                <div >
+                    <div id="humidity">Humidité: -</div>
+                    <div id="wind">Vent: —</div>
+
+                </div>
+            </section>
+
+             <footer id="status">Statut : en attente</footer>
+            
+        </main>
+        <script defer src="meteo.js"></script>
+    </body>
+</html>

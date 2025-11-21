@@ -1,0 +1,23 @@
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    background-color: aqua;
+    padding: 20px;
+    
+}
+body{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+.t-size {
+    font-size: 5em;
+    font-weight: bold;
+    
+}
